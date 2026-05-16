@@ -1,0 +1,302 @@
+{
+  "report_generation_aggregate": {
+    "MedGemma": {
+      "Avg BLEU-1": 0.1649,
+      "Avg BLEU-4": 0.0064,
+      "Avg ROUGE-L": 0.1875,
+      "Avg Time(s)": 0.0,
+      "Avg Findings Len": 153
+    },
+    "CLIP": {
+      "Avg BLEU-1": 0.2364,
+      "Avg BLEU-4": 0.0049,
+      "Avg ROUGE-L": 0.1956,
+      "Avg Time(s)": 0.0,
+      "Avg Findings Len": 44
+    }
+  },
+  "qa_aggregate": {
+    "Exact_Match": {
+      "CLIP": 0.0,
+      "COLPALI": 0.0
+    },
+    "Token_F1": {
+      "CLIP": 0.0673,
+      "COLPALI": 0.0673
+    },
+    "ROUGE_L": {
+      "CLIP": 0.0673,
+      "COLPALI": 0.0673
+    },
+    "BLEU_1": {
+      "CLIP": 0.0545,
+      "COLPALI": 0.0545
+    },
+    "avg_latency_s": {
+      "CLIP": 0.0,
+      "COLPALI": 0.0
+    }
+  },
+  "mimic_report_aggregate": {
+    "MedGemma": {
+      "Avg BLEU-1": 0.4291,
+      "Avg ROUGE-L": 0.1779,
+      "Avg Time(s)": 0.0
+    },
+    "CLIP": {
+      "Avg BLEU-1": 0.392,
+      "Avg ROUGE-L": 0.1119,
+      "Avg Time(s)": 0.0
+    }
+  },
+  "mimic_qa_aggregate": [
+    {
+      "benchmark": "mimic_qa_dataset",
+      "retriever": "COLPALI",
+      "n_questions": 60,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.2506,
+      "ROUGE_L": 0.2275,
+      "BLEU_1": 0.2425,
+      "avg_latency_s": 0.0
+    },
+    {
+      "benchmark": "mimic_qa_dataset",
+      "retriever": "CLIP",
+      "n_questions": 60,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.2506,
+      "ROUGE_L": 0.2275,
+      "BLEU_1": 0.2425,
+      "avg_latency_s": 0.0
+    }
+  ],
+  "per_case_report": [
+    {
+      "case": "Normal",
+      "MedGemma_BLEU1": 0.2268,
+      "MedGemma_BLEU4": 0.0213,
+      "MedGemma_ROUGE_L": 0.2645,
+      "MedGemma_time_s": 0.001,
+      "MedGemma_findings_len": 153,
+      "CLIP_BLEU1": 0.4091,
+      "CLIP_BLEU4": 0.0244,
+      "CLIP_ROUGE_L": 0.4118,
+      "CLIP_time_s": 0.0,
+      "CLIP_findings_len": 44
+    },
+    {
+      "case": "Cardiomegaly",
+      "MedGemma_BLEU1": 0.1753,
+      "MedGemma_BLEU4": 0.0106,
+      "MedGemma_ROUGE_L": 0.186,
+      "MedGemma_time_s": 0.0,
+      "MedGemma_findings_len": 153,
+      "CLIP_BLEU1": 0.2273,
+      "CLIP_BLEU4": 0.0,
+      "CLIP_ROUGE_L": 0.1579,
+      "CLIP_time_s": 0.0,
+      "CLIP_findings_len": 44
+    },
+    {
+      "case": "Pneumonia",
+      "MedGemma_BLEU1": 0.1649,
+      "MedGemma_BLEU4": 0.0,
+      "MedGemma_ROUGE_L": 0.1955,
+      "MedGemma_time_s": 0.0,
+      "MedGemma_findings_len": 153,
+      "CLIP_BLEU1": 0.25,
+      "CLIP_BLEU4": 0.0,
+      "CLIP_ROUGE_L": 0.175,
+      "CLIP_time_s": 0.0,
+      "CLIP_findings_len": 44
+    },
+    {
+      "case": "Pneumothorax",
+      "MedGemma_BLEU1": 0.1649,
+      "MedGemma_BLEU4": 0.0,
+      "MedGemma_ROUGE_L": 0.1832,
+      "MedGemma_time_s": 0.0,
+      "MedGemma_findings_len": 153,
+      "CLIP_BLEU1": 0.1818,
+      "CLIP_BLEU4": 0.0,
+      "CLIP_ROUGE_L": 0.1282,
+      "CLIP_time_s": 0.0,
+      "CLIP_findings_len": 44
+    },
+    {
+      "case": "Pleural Effusion",
+      "MedGemma_BLEU1": 0.0928,
+      "MedGemma_BLEU4": 0.0,
+      "MedGemma_ROUGE_L": 0.1085,
+      "MedGemma_time_s": 0.0,
+      "MedGemma_findings_len": 153,
+      "CLIP_BLEU1": 0.1136,
+      "CLIP_BLEU4": 0.0,
+      "CLIP_ROUGE_L": 0.1053,
+      "CLIP_time_s": 0.0,
+      "CLIP_findings_len": 44
+    }
+  ],
+  "per_case_qa": [
+    {
+      "retriever": "COLPALI",
+      "case": "Normal",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.1536,
+      "ROUGE_L": 0.1536,
+      "BLEU_1": 0.1212,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "COLPALI",
+      "case": "Cardiomegaly",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.037,
+      "ROUGE_L": 0.037,
+      "BLEU_1": 0.0303,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "COLPALI",
+      "case": "Pneumonia",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.0333,
+      "ROUGE_L": 0.0333,
+      "BLEU_1": 0.0303,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "COLPALI",
+      "case": "Pneumothorax",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.0417,
+      "ROUGE_L": 0.0417,
+      "BLEU_1": 0.0303,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "COLPALI",
+      "case": "Pleural Effusion",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.071,
+      "ROUGE_L": 0.071,
+      "BLEU_1": 0.0606,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "CLIP",
+      "case": "Normal",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.1536,
+      "ROUGE_L": 0.1536,
+      "BLEU_1": 0.1212,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "CLIP",
+      "case": "Cardiomegaly",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.037,
+      "ROUGE_L": 0.037,
+      "BLEU_1": 0.0303,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "CLIP",
+      "case": "Pneumonia",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.0333,
+      "ROUGE_L": 0.0333,
+      "BLEU_1": 0.0303,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "CLIP",
+      "case": "Pneumothorax",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.0417,
+      "ROUGE_L": 0.0417,
+      "BLEU_1": 0.0303,
+      "avg_latency_s": 0.0
+    },
+    {
+      "retriever": "CLIP",
+      "case": "Pleural Effusion",
+      "n_questions": 3,
+      "Exact_Match": 0.0,
+      "Token_F1": 0.071,
+      "ROUGE_L": 0.071,
+      "BLEU_1": 0.0606,
+      "avg_latency_s": 0.0
+    }
+  ],
+  "model_analysis": {
+    "report_generation": {
+      "MedGemma": {
+        "strengths": [
+          "Generative output",
+          "Follows section structure",
+          "Clinical terminology",
+          "Evidence-based phrasing"
+        ],
+        "weaknesses": [
+          "High GPU memory (>8GB)",
+          "Slow inference (~5-15s)",
+          "Requires HuggingFace auth"
+        ],
+        "best_for": "Production clinical reporting where detail matters"
+      },
+      "CLIP": {
+        "strengths": [
+          "Very fast (<0.5s)",
+          "No GPU required",
+          "Zero-shot",
+          "Lightweight"
+        ],
+        "weaknesses": [
+          "Template-based output",
+          "Cannot generalize beyond predefined patterns",
+          "Lacks clinical nuance"
+        ],
+        "best_for": "Quick triage or screening when compute is limited"
+      }
+    },
+    "qa_retriever": {
+      "ColPali": {
+        "strengths": [
+          "Native multimodal (image patches)",
+          "High recall for visual queries",
+          "Better image-text alignment"
+        ],
+        "weaknesses": [
+          "Larger model size",
+          "Slower indexing",
+          "Requires colpali_engine package"
+        ],
+        "best_for": "Visual queries requiring fine-grained image understanding"
+      },
+      "CLIP": {
+        "strengths": [
+          "Fast",
+          "Proven baseline",
+          "Widely available"
+        ],
+        "weaknesses": [
+          "Single embedding per image",
+          "Less granular than ColPali"
+        ],
+        "best_for": "Text-centric queries in the knowledge base"
+      }
+    }
+  }
+}

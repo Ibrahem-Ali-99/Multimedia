@@ -1,0 +1,8 @@
+{
+  "source_csv": "mimic-cxr-dataset\\mimic_cxr_aug_train.csv",
+  "n_studies": 500,
+  "n_pairs": 10000,
+  "random_seed": 42,
+  "label_source": "report_text_inference",
+  "schema": "14 CheXpert-style label questions + 6 general report questions per study"
+}

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Secrets
+.env
+.env.*
+
+# Large dataset (download separately)
+mimic-cxr-dataset/
+*.zip
+
+# Generated / bulky artifacts (regenerate with cxr-build-qa)
+data/qa_train.json
+data/qa_train.csv
+data/knowledge_base.pkl
+
+# Optional: keep outputs/ for benchmark JSON — uncomment to ignore
+# outputs/

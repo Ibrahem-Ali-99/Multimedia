@@ -1,0 +1,11 @@
+retriever,case,n_questions,Exact_Match,Token_F1,ROUGE_L,BLEU_1,avg_latency_s
+COLPALI,Normal,3,0.0,0.1536,0.1536,0.1212,0.0
+COLPALI,Cardiomegaly,3,0.0,0.037,0.037,0.0303,0.0
+COLPALI,Pneumonia,3,0.0,0.0333,0.0333,0.0303,0.0
+COLPALI,Pneumothorax,3,0.0,0.0417,0.0417,0.0303,0.0
+COLPALI,Pleural Effusion,3,0.0,0.071,0.071,0.0606,0.0
+CLIP,Normal,3,0.0,0.1536,0.1536,0.1212,0.0
+CLIP,Cardiomegaly,3,0.0,0.037,0.037,0.0303,0.0
+CLIP,Pneumonia,3,0.0,0.0333,0.0333,0.0303,0.0
+CLIP,Pneumothorax,3,0.0,0.0417,0.0417,0.0303,0.0
+CLIP,Pleural Effusion,3,0.0,0.071,0.071,0.0606,0.0

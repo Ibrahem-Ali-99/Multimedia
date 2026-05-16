@@ -1,0 +1,9 @@
+image_path,MedGemma_BLEU1,MedGemma_ROUGE_L,MedGemma_time_s,CLIP_BLEU1,CLIP_ROUGE_L,CLIP_time_s
+mimic-cxr-dataset\official_data_iccv_final\files/p16/p16377954/s50777008/56326c07-0b439bf1-67002e6a-201fa0da-f78cb38e.jpg,0.567,0.1954,0.0,0.5227,0.1024,0.0
+mimic-cxr-dataset\official_data_iccv_final\files/p10/p10113898/s50618735/8aa784cb-b38ef426-205066c4-56e663f2-d4a8a7df.jpg,0.4124,0.1329,0.0,0.2955,0.0608,0.0
+mimic-cxr-dataset\official_data_iccv_final\files/p16/p16761328/s54184542/4ed9c541-8a452395-6b9f81ba-f13bc688-73ae3b59.jpg,0.3814,0.1375,0.0,0.3182,0.0674,0.0
+mimic-cxr-dataset\official_data_iccv_final\files/p16/p16715089/s52754931/5c908cea-aebfa7d2-b35f9193-225959a6-4fb62b05.jpg,0.4124,0.1419,0.0,0.3409,0.07,0.0
+mimic-cxr-dataset\official_data_iccv_final\files/p11/p11156725/s52010141/691d2a17-b88e4244-e727b132-0c143321-aba12655.jpg,0.4021,0.1371,0.0,0.3636,0.0746,0.0
+mimic-cxr-dataset\official_data_iccv_final\files/p18/p18635332/s55776951/7665dce5-1b87d365-42f761f9-0fe21d19-467602ea.jpg,0.4742,0.1905,0.0,0.4091,0.1162,0.0
+mimic-cxr-dataset\official_data_iccv_final\files/p18/p18362261/s58974342/03a30803-f62f451f-2470fbf0-b8084083-1d122005.jpg,0.3711,0.2404,0.0,0.4318,0.2,0.0
+mimic-cxr-dataset\official_data_iccv_final\files/p10/p10587706/s57128551/06e9041c-631b1ea7-0aa110eb-3e1c073f-1ea6af72.jpg,0.4124,0.2476,0.0,0.4545,0.2038,0.0

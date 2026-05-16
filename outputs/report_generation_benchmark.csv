@@ -1,0 +1,6 @@
+case,MedGemma_BLEU1,MedGemma_BLEU4,MedGemma_ROUGE_L,MedGemma_time_s,MedGemma_findings_len,CLIP_BLEU1,CLIP_BLEU4,CLIP_ROUGE_L,CLIP_time_s,CLIP_findings_len
+Normal,0.2268,0.0213,0.2645,0.001,153,0.4091,0.0244,0.4118,0.0,44
+Cardiomegaly,0.1753,0.0106,0.186,0.0,153,0.2273,0.0,0.1579,0.0,44
+Pneumonia,0.1649,0.0,0.1955,0.0,153,0.25,0.0,0.175,0.0,44
+Pneumothorax,0.1649,0.0,0.1832,0.0,153,0.1818,0.0,0.1282,0.0,44
+Pleural Effusion,0.0928,0.0,0.1085,0.0,153,0.1136,0.0,0.1053,0.0,44

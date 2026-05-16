@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cxr-intelligence"
+version = "0.1.0"
+description = "Chest X-ray report generation and RAG-based QA on MIMIC-CXR"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "pillow",
+    "torch",
+    "transformers",
+    "gradio",
+]
+
+[project.optional-dependencies]
+gpu = ["bitsandbytes", "accelerate"]
+colpali = ["colpali-engine"]
+
+[project.scripts]
+cxr-build-qa = "cxr_intelligence.dataset.inspector:main"
+cxr-benchmark = "cxr_intelligence.benchmark.comparison:main"
+cxr-app = "cxr_intelligence.app.gradio_app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
